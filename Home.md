@@ -9,7 +9,7 @@
 
 ## Getting Started
 
-* Read the Project One Sheet
+* Read the [Google Drive](https://drive.google.com/drive/u/0/folders/0ADDj1EJQnl75Uk9PVA)
 * Slack <> asking if there is available volunteer opportunities.
 * Join the [#community-survey](https://app.slack.com/client/T04502KQX/C01H0HUDMCK) slack channel and introduce yourself
 * Accept your Google Drive invite to access the shared folder and begin reviewing the content.
