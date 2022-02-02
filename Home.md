@@ -18,7 +18,7 @@
 * Review our Project Management Board, UI/UX Board, and Development Project Board to get familiar with current initiatives.
 
 ## Team meetings
-Team meets weekly on Monday's 12pm - 1pm PST via Zoom.
+Team meets weekly on Monday's 12pm - 1pm PST via [Zoom](https://us02web.zoom.us/j/88256404182?pwd=SmdVcDU3K1FRY2ludUVmdE9odWFMZz09).
 
 ## Open Community Survey Product Journey
 
