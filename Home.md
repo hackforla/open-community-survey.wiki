@@ -11,7 +11,7 @@
 
 * Read the Project One Sheet
 * Slack <> asking if there is available volunteer opportunities.
-* Join the #community-survey slack channel and introduce yourself
+* Join the [#community-survey](https://app.slack.com/client/T04502KQX/C01H0HUDMCK) slack channel and introduce yourself
 * Accept your Google Drive invite to access the shared folder and begin reviewing the content.
 * Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/13AxVZfA4hLxkZ32u4qa5KgPwjbQBku9IRMdLblvt1Cg/edit#gid=1806338047). Then, Slack our channel with "Added to Roster".
 * Enable Two Factor Authentication on your Github Account - Refer to [Hack for LA's 2FA Guide](https://www.hackforla.org/guide-pages/2FA).
