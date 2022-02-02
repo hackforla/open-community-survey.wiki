@@ -19,7 +19,7 @@
 
 ## Team meetings
 
-* Weekly Team meets weekly on Monday's 12pm - 1pm PST via [Zoom](https://us02web.zoom.us/j/88256404182?pwd=SmdVcDU3K1FRY2ludUVmdE9odWFMZz09).
+* Team meets weekly on Monday's 12pm - 1pm PST via [Zoom](https://us02web.zoom.us/j/88256404182?pwd=SmdVcDU3K1FRY2ludUVmdE9odWFMZz09).
 * The First Monday every month, only the PM's meeting with Bonnie happens to plan ahead for the rest of the week.
 * Team does not meet the week of Thanksgiving - 11/22 - 11/28.
 * No meetings Occur during the month of December.
