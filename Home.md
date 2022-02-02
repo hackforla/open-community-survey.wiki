@@ -1,19 +1,21 @@
 # Welcome to the open-community-survey wiki!
 
 ## Objectives
-Ensure volunteers are achieving their goals
-Deliver value to Hack for LA stakeholders or end-users
-Ensure the team is running efficiently and effectively
-Create inclusive opportunities for professional development
+
+* Ensure volunteers are achieving their goals
+* Deliver value to Hack for LA stakeholders or end-users
+* Ensure the team is running efficiently and effectively
+* Create inclusive opportunities for professional development
 
 ## Getting Started
-Read the Project One Sheet
-Slack <> asking if there is available volunteer opportunities.
-Join the #community-survey slack channel and introduce yourself
-Accept your Google Drive invite to access the shared folder and begin reviewing the content.
-Add yourself to the Team Roster. Then, Slack our channel with "Added to Roster".
-Enable Two Factor Authentication on your Github Account - Refer to Hack for LA's 2FA Guide.
-Review our Project Management Board, UI/UX Board, and Development Project Board to get familiar with current initiatives.
+
+* Read the Project One Sheet
+* Slack <> asking if there is available volunteer opportunities.
+* Join the #community-survey slack channel and introduce yourself
+* Accept your Google Drive invite to access the shared folder and begin reviewing the content.
+* Add yourself to the Team Roster. Then, Slack our channel with "Added to Roster".
+* Enable Two Factor Authentication on your Github Account - Refer to Hack for LA's 2FA Guide.
+* Review our Project Management Board, UI/UX Board, and Development Project Board to get familiar with current initiatives.
 
 ## Team meetings
 Team meets weekly on Monday's 12pm - 1pm PST via Zoom.
