@@ -32,6 +32,7 @@
 
 
 ## UX/UI Guide
+* [User Research](User-Research)
 
 
 ## Data Scientists' Guide:
