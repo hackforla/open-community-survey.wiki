@@ -1,6 +1,6 @@
 # User Research
 
-
+[User Impact Research](https://github.com/hackforla/open-community-survey/wiki/User-Impact-Research)
 
 Format for pages:
 ---
