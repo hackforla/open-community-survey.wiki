@@ -1,7 +1,11 @@
 # User Research
 
+
+
+Format for pages:
 ---
 ```
+
 # [Name of Research]
 
 ## Research Date: 
