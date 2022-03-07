@@ -27,6 +27,8 @@ https://drive.google.com/drive/folders/1jtHjvpDqHTIo0gUtrjlVmBR0oKNPA9Lm?usp=sha
 ### Scripts
 
 ### Interview recordings & Transcripts
+[Interview with Julien Antelin from Department of Neighborhood Empowerment](https://drive.google.com/drive/folders/1niL4lLMjg-DpXRdzPWTylqb4YQGndeBO?usp=sharing)
+[Interviews with Internal Stakeholders](https://drive.google.com/drive/folders/1TH5knIG2oA6EsnhDVzvp8zEEKPvLBCNf?usp=sharing)
 
 ### Synthesis (Miro or Figjam)
 
