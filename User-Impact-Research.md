@@ -31,6 +31,7 @@ https://drive.google.com/drive/folders/1jtHjvpDqHTIo0gUtrjlVmBR0oKNPA9Lm?usp=sha
 * [Interviews with Internal Stakeholders](https://drive.google.com/drive/folders/1TH5knIG2oA6EsnhDVzvp8zEEKPvLBCNf?usp=sharing)
 
 ### Synthesis (Miro or Figjam)
+* [Miro card sorting](https://miro.com/app/board/o9J_lsQmLXQ=/)
 
 ### Presentation of Findings	
 
