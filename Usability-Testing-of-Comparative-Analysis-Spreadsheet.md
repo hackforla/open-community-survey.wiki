@@ -21,6 +21,6 @@ First phase complete. Need to implement and test recommendations.
 ### Synthesis (Miro or Figjam)
 
 ### Presentation of Findings	
+[Recommendations](https://docs.google.com/document/d/1eX9P_lQj6Uh5aZmK8p_WsC65t9ReqKPwWIfUXA15Ypc/edit)
 
 ### Action Items Spreadsheet
-[Recommendations](https://docs.google.com/document/d/1eX9P_lQj6Uh5aZmK8p_WsC65t9ReqKPwWIfUXA15Ypc/edit)
