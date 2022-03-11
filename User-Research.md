@@ -1,6 +1,7 @@
 # User Research
 
-[User Impact Research](https://github.com/hackforla/open-community-survey/wiki/User-Impact-Research)
+* [User Impact Research](https://github.com/hackforla/open-community-survey/wiki/User-Impact-Research)
+* [Usability Testing of Comparative Analysis Spreadsheet](https://github.com/hackforla/open-community-survey/wiki/Usability-Testing-of-Comparative-Analysis-Spreadsheet)
 
 Format for pages:
 ---
