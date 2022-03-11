@@ -2,9 +2,11 @@
 
 ## Background: 
 
-## Research Date: August-October 2021
+## Research Date:
+August-October 2021
 
-## Current Status: First phase complete. Need to implement and test recommendations.
+## Current Status: 
+First phase complete. Need to implement and test recommendations.
 
 ## Outstanding task items: 
 
