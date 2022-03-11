@@ -23,3 +23,4 @@ First phase complete. Need to implement and test recommendations.
 ### Presentation of Findings	
 
 ### Action Items Spreadsheet
+[Recommendations](https://docs.google.com/document/d/1eX9P_lQj6Uh5aZmK8p_WsC65t9ReqKPwWIfUXA15Ypc/edit)
