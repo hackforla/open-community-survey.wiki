@@ -7,5 +7,5 @@
 * Ensure the team is running efficiently and effectively
 * Create inclusive opportunities for professional development
 
-### Objects [One Sheet]()
+### Objects [One Sheet](https://docs.google.com/document/d/1oiCWwN0aUZEYXa_ir2n0l6D47fkXqFEQFkh4YMW3CjY/preview)
 
