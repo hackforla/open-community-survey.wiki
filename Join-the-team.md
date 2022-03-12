@@ -4,7 +4,7 @@
 
 ## Getting Started
 
-* Read the [Project Sheet](https://docs.google.com/spreadsheets/d/13AxVZfA4hLxkZ32u4qa5KgPwjbQBku9IRMdLblvt1Cg/edit#gid=1806338047)
+* Read the [Project Sheet](https://docs.google.com/document/d/1oiCWwN0aUZEYXa_ir2n0l6D47fkXqFEQFkh4YMW3CjY/preview)
 * Join the [#community-survey](https://app.slack.com/client/T04502KQX/C01H0HUDMCK) Slack channel and introduce yourself
 * Slack us your email address so that we can add you to our calendar invite and Google Drive, etc. (If you are interested in observing before you join, let us know when you slack us your email).
 * Accept your [Google Drive](https://drive.google.com/drive/u/0/folders/0ADDj1EJQnl75Uk9PVA) invite to access the shared folder.
