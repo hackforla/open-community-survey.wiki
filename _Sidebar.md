@@ -2,7 +2,7 @@
 [About the Project](Home)
 
 ## Our Team
-[Joining the Team](Joining-the-Team)
+[Joining the Team](Join-the-team)
 
 [The Team](The-Team)
 
