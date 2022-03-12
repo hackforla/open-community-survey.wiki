@@ -24,8 +24,9 @@
 ---
 ## Who are you?
 
-## UX/UI
+## UI/UX
 * [User Research](User-Research)
+* [Designer](Designer)
 
 ## Data Scientists
 ## Developer
