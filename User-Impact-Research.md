@@ -8,7 +8,7 @@
 Researching needs of SEIE Survey to see if we need to add questions
 
 ## Outstanding task items
-See #20
+See [#20](https://github.com/hackforla/open-community-survey/issues/20)
 
 ## Assets
 
