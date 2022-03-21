@@ -1,23 +1,14 @@
 # User Impact Research
 
 
+
 ## Research Date: 
 
 ## Current Status:
-Researching needs of Access the Data Team to see if we need to add questions
+Researching needs of SEIE Survey to see if we need to add questions
 
 ## Outstanding task items
-* Talk to Sarah Nabelsi from Access the Data team
-* Update research plan again
-* Create slide deck to train people to conduct interviews
-* Recruit/assign people to conduct interviews
-* Schedule interviews
-* Conduct interviews
-* Transcribe interviews
-* Compile notes
-* Share relevant quotes with relevant teams
-* Create presentation of research results
-* Present results within Hack for LA
+See #20
 
 ## Assets
 
