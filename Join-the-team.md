@@ -36,5 +36,5 @@
 * Pull Request Review Guide
 
 ## PM
-PM Responsibilities
+[PM Responsibilities](Product-Management)
 
