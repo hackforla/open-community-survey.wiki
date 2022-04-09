@@ -1,0 +1,2 @@
+If you source new designs for website or other presentation materials we need to add it to the credits page. 
+See [Design Credits Page Issue](https://github.com/hackforla/open-community-survey/issues/56) issue.
