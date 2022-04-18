@@ -9,7 +9,7 @@ The purpose of this research is to assess the impact of Hack for LA's work and t
 ## Research Date: 
 
 ## Current Status:
-Researching needs of SEIE Survey to see if we need to add questions
+Final research plan draft complete.
 
 ## Outstanding task items
 See [#20](https://github.com/hackforla/open-community-survey/issues/20)
