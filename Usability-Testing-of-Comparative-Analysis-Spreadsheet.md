@@ -30,5 +30,6 @@ First phase complete. Need to implement and test recommendations.
 
 ### Presentation of Findings	
 * [Recommendations](https://docs.google.com/document/d/1eX9P_lQj6Uh5aZmK8p_WsC65t9ReqKPwWIfUXA15Ypc/edit)
+* [Replication Guide](https://docs.google.com/document/d/14Yy9KV4EfqV2lQ98gM8UJwGF5hGy2Pd6/edit?usp=sharing&ouid=112003812395604292634&rtpof=true&sd=true)
 
 ### Action Items Spreadsheet
