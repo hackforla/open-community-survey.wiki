@@ -2,7 +2,7 @@
 
 ## Background: 
 The purpose of this research is to assess the impact of Hack for LA's work and to assist in assessing the impact of the work of the organizations with which Hack for LA works. As of April 2022, the research is intended to cover:
-* Website redesign workshops held in collaboration with the Los Angeles Department of Neighborhood Empowerment (also known as DONE or EmpowerLA), Hack for LA, and Super by Design
+* [Website redesign workshops](https://github.com/hackforla/community-survey-empowerLA-website/wiki/Process) held in collaboration with the Los Angeles Department of Neighborhood Empowerment (also known as DONE or EmpowerLA), Hack for LA, and Super by Design
 * Data analysis for the [Social and Economic Inclusiveness and Equity (SEIE) survey](https://empowerla.org/data/)
 * Comparative analysis of the 99 neighborhood council websites (to the extent that this project is complete at the time of the research)
 
