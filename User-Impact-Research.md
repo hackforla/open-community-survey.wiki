@@ -17,7 +17,8 @@ See [#20](https://github.com/hackforla/open-community-survey/issues/20)
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
-https://drive.google.com/drive/folders/1jtHjvpDqHTIo0gUtrjlVmBR0oKNPA9Lm?usp=sharing
+* [Research Plan](https://drive.google.com/drive/folders/1jtHjvpDqHTIo0gUtrjlVmBR0oKNPA9Lm?usp=sharing)
+* [Spreadsheet of Potential Interviewees](https://docs.google.com/spreadsheets/d/1qQtvTz_EcOdYQdZe3eXniQ0hVMkCWSBxRN1kBcmQOcg/edit?usp=sharing)
 
 ### Scripts
 
