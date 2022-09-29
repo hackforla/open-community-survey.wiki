@@ -12,7 +12,10 @@ The purpose of this research is to assess the impact of Hack for LA's work and t
 Final research plan draft complete.
 
 ## Outstanding task items
-See [#20](https://github.com/hackforla/open-community-survey/issues/20)
+Train volunteers to conduct interviews
+Conduct interviews
+Compile information
+Present information
 
 ## Assets
 
