@@ -9,6 +9,10 @@ August-October 2021
 ## Current Status: 
 First phase complete. Need to implement and test recommendations.
 
+## All Issues
+- Label: [Feature: Comparative Analysis](https://github.com/hackforla/open-community-survey/labels/feature%3A%20Comparative%20Analysis)
+
+
 ## Outstanding task items: 
 
 ## Assets
