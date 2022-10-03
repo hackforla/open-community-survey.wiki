@@ -24,7 +24,7 @@ The purpose of this research is to assess the impact of Hack for LA's work and t
 Final research plan draft complete.
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [feature: Impact Interview](https://github.com/hackforla/open-community-survey/labels/feature%3A%20Impact%20Interview)
 
 ## Outstanding task items
 * Train volunteers to conduct interviews
