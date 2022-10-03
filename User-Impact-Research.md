@@ -8,8 +8,23 @@ The purpose of this research is to assess the impact of Hack for LA's work and t
 
 ## Research Date: 
 
+## Research Roadmap (this research is a subset of this roadmap)
+- Wiki page: 
+- Roadmap document: 
+
+## Summary of Research 
+
+### Question
+
+### Purpose
+
+### Methods
+
 ## Current Status:
 Final research plan draft complete.
+
+## All Issues
+- Label: [Feature: RP ]()
 
 ## Outstanding task items
 * Train volunteers to conduct interviews
@@ -35,3 +50,7 @@ Final research plan draft complete.
 ### Presentation of Findings	
 
 ### Action Items Spreadsheet
+
+---
+### Related Wiki Pages
+- [Research Home page](User-Research)
